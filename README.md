@@ -48,6 +48,10 @@ pkg update && pkg install tsu-next
 
 You can trigger the root shell using either binary alias:
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b780923f-b3be-4592-ab7d-46c6f3baefbc" alt="tsu-next banner" width="100%">
+</p>
+
 # Launch root shell using primary alias
 ```bash
 tsu
