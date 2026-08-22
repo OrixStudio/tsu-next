@@ -33,7 +33,7 @@ pkg remove tsu -y
 
 To access `tsu-next` and other official packages, you must first register the **OrixRepos** repository in your Termux environment.
 
-👉 <a href="https://orixstudio.github.io/OrixRepos" target="_blank"><strong>[CLICK HERE TO OPEN ORIXREPO]</strong></a>
+👉 <a href="https://orixstudio.github.io/OrixRepo" target="_blank"><strong>[CLICK HERE TO OPEN ORIXREPO]</strong></a>
 
 > **Note:** Visit the link above to view the live package tree and copy the repository setup script directly into Termux.
 
